@@ -1,0 +1,3 @@
+# Optional CUDA 12 dependencies. Use one CuPy installation per environment.
+-r requirements.txt
+cupy-cuda12x==13.6.0
