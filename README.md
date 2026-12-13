@@ -15,7 +15,7 @@ The notebook presents the methods and numerical results. The Python scripts run 
 
 | File | Purpose |
 |---|---|
-| `SMC Georges - English.ipynb` | Executed notebook with the project results |
+| `Project notebook.ipynb` | Executed notebook with the project results |
 | `ou_model.py` | OU transition law, guiding potentials and constants |
 | `particle_filters.py` | Fine-grid and vectorized Bootstrap/Bridge filters |
 | `pmmh.py` | Exact MH, PMMH, pilot tuning and MCMC ESS |
